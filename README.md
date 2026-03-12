@@ -9,7 +9,6 @@ A simple and efficient stopwatch application that allows users to start, pause, 
 * Track and display multiple lap times during a single session
   
 🛠️ Tech Stack
-## Programming Language:
 * HTML
 * CSS
 * Javascript
